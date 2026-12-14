@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "gazikclient",
+  "version": "2.5.1",
+  "name": "GazikClient",
+  "description": "GazikClient in-game dashboard and draggable HUD for Minecraft 1.21.4 Fabric.",
+  "authors": [
+    "GazikClient"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.gazikclient.GazikClientMod"
+    ]
+  },
+  "mixins": [
+    "gazikclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
